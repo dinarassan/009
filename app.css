@@ -731,6 +731,11 @@ a { color: inherit; text-decoration: none; }
   transition: background var(--t-fast);
 }
 .calendar-day:hover { background: var(--surface-2); }
+.calendar-day.drag-over {
+  background: var(--primary-soft);
+  outline: 2px dashed var(--primary);
+  outline-offset: -4px;
+}
 .calendar-day:nth-child(7n) { border-right: none; }
 .calendar-day.other-month { background: var(--surface-2); color: var(--text-faint); }
 .calendar-day.other-month .calendar-day-num { color: var(--text-faint); }
